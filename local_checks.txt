@@ -1,0 +1,8 @@
+rank configurations 6144
+strict and weak threshold tests 380928
+forests 1486
+rotations 27360
+protected 15840
+joins 44520
+closings 1440
+PASS: finite rank, threshold and path tests.

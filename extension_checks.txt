@@ -1,0 +1,9 @@
+Poisson derivative polynomial identities 10
+one-entry order bounds 73728
+rank crossing tests, including ties 147456
+zero-price shifts 15030
+inverse price cases 1792 including unattained quotas 1216
+subcubic graphs in matching-deficit check 12068
+two-copy configurations 9305 with cycles 992
+projection-preserving moves 25344
+PASS. Finite identities and examples only.

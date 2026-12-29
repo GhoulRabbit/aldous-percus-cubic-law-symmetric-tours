@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the preprint using the preferred citation."
+title: "Cubic scaling of near-optimal tours and regular factors in mean field and high dimensions"
+authors:
+  - family-names: Nie
+    given-names: Zirun
+    affiliation: "Qiuzhen College, Tsinghua University"
+version: "1.0"
+date-released: "2026-12-29"
+repository-code: "https://github.com/GhoulRabbit/aldous-percus-cubic-law-symmetric-tours"
+url: "https://ghoulrabbit.github.io/aldous-percus-cubic-law-symmetric-tours/"
+preferred-citation:
+  type: report
+  title: "Cubic scaling of near-optimal tours and regular factors in mean field and high dimensions"
+  authors:
+    - family-names: Nie
+      given-names: Zirun
+  year: 2026
+  month: 12
+  version: "1.0"
+  url: "https://github.com/GhoulRabbit/aldous-percus-cubic-law-symmetric-tours/tree/v1.0"

@@ -1,0 +1,5 @@
+admissible nonzero edge words 1570
+order-statistic nodes 68405
+boundary targets 15030
+exact beta integrals 50
+PASS. Deterministic score lists and finite identities only.

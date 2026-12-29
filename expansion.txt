@@ -1,0 +1,7 @@
+Expansion of (3 b J^2/2) d kappa, in powers of 1/d
+C = 1/b, L = L_b, M2 = v_b, M3 = centred third log-gamma moment
+0 1
+1 -1*C + 1*L
+2 -1*C*L + 1*C*M2 + 1/2*L^2
+3 -1/2*C*L^2 + 1*C*L*M2 - 1*C*M2 - 1*C*M3 + 1/6*L^3 - 1/2*M2^2 - 2/3*M3
+PASS: row normalization, message corrections and expansion through order 3.

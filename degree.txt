@@ -1,0 +1,6 @@
+Expansion of (3/2) d J^2 b^(1-1/d) kappa in 1/b, a=1/d
+0 1*a^0
+1 0
+2 -1/6*a^1 + 1/2*a^2 - 5/6*a^3 + 1/2*a^4
+3 -1/2*a^2 + 2*a^3 + 2*a^4 - 9*a^5 + 11/2*a^6
+PASS. Formal identities through b^-3 and both displayed intermediate expansions.
